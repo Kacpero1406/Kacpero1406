@@ -1,6 +1,6 @@
-<img src="metrics/header.svg" width="100%" alt="Kacper Kulon. Cyberbezpieczeństwo i GRC.">
+<img src="metrics/header.svg" width="100%" alt="Kacper Kulon. Cyberbezpieczeństwo, kierunek pentesting.">
 
-Cześć! Studiuję cyberbezpieczeństwo, a najbardziej interesuje mnie GRC: ryzyko, zgodność i NIS2. Aplikacje i narzędzia tworzę z pomocą AI: planuję funkcje, sprawdzam działanie i poprawiam błędy. Znam podstawy Pythona i cały czas się uczę. Chcę rozwijać się w pentestingu oraz w tworzeniu gier, aplikacji i systemów dla firm.
+Cześć! Studiuję cyberbezpieczeństwo i chcę iść w stronę pentestingu. Interesuje mnie też GRC: ryzyko, zgodność i NIS2. Aplikacje, gry i narzędzia tworzę z pomocą AI: planuję funkcje, sprawdzam działanie i poprawiam błędy. Znam podstawy Pythona i cały czas się uczę. Poza bezpieczeństwem chcę rozwijać się w tworzeniu gier, aplikacji i systemów dla firm.
 
 <img src="metrics/stats.svg" width="100%" alt="Statystyki: projekty, aplikacje online, języki">
 
@@ -14,13 +14,6 @@ Cześć! Studiuję cyberbezpieczeństwo, a najbardziej interesuje mnie GRC: ryzy
 
 [Samoocena NIS2 i rejestr ryzyk](https://kacpero1406.github.io/nis2-gap-tracker/) · [Rejestr incydentów z terminami NIS2 i RODO](https://kacpero1406.github.io/incident-timeline/) · [Trasy kierowców i panel dyspozytora](https://kacpero1406.github.io/delivery-routes/) · [Szyfrowane notatki](https://kacpero1406.github.io/encrypted-notes/) · [Zaszyfrowana wiadomość w obrazie](https://kacpero1406.github.io/image-steganography/) · [Kalkulator podsieci](https://kacpero1406.github.io/subnet-calculator/) · [Wizualizacja algorytmów szukania drogi](https://kacpero1406.github.io/pathfinding-visualizer/) · [Baza wiedzy o cyberbezpieczeństwie](https://kacpero1406.github.io/spa-js-azure/) · [Radio internetowe](https://kacpero1406.github.io/radio-app-aws/) · [Gra Snake](https://kacpero1406.github.io/snake-game/)
 
-## GRC i zgodność
-
-<p>
-<a href="https://github.com/Kacpero1406/nis2-gap-tracker"><img src="metrics/projects/nis2-gap-tracker.svg" width="49%" alt="nis2-gap-tracker: samoocena NIS2 i rejestr ryzyk"></a>
-<a href="https://github.com/Kacpero1406/incident-timeline"><img src="metrics/projects/incident-timeline.svg" width="49%" alt="incident-timeline: rejestr incydentów z terminami NIS2 i RODO"></a>
-</p>
-
 ## Cyberbezpieczeństwo
 
 <p>
@@ -32,6 +25,13 @@ Cześć! Studiuję cyberbezpieczeństwo, a najbardziej interesuje mnie GRC: ryzy
 <a href="https://github.com/Kacpero1406/encrypted-notes"><img src="metrics/projects/encrypted-notes.svg" width="49%" alt="encrypted-notes: szyfrowane notatki"></a>
 <a href="https://github.com/Kacpero1406/image-steganography"><img src="metrics/projects/image-steganography.svg" width="49%" alt="image-steganography: ukrywanie i wykrywanie wiadomości w obrazie"></a>
 <a href="https://github.com/Kacpero1406/spa-js-azure"><img src="metrics/projects/spa-js-azure.svg" width="49%" alt="spa-js-azure: baza wiedzy o cyberbezpieczeństwie"></a>
+</p>
+
+## GRC i zgodność
+
+<p>
+<a href="https://github.com/Kacpero1406/nis2-gap-tracker"><img src="metrics/projects/nis2-gap-tracker.svg" width="49%" alt="nis2-gap-tracker: samoocena NIS2 i rejestr ryzyk"></a>
+<a href="https://github.com/Kacpero1406/incident-timeline"><img src="metrics/projects/incident-timeline.svg" width="49%" alt="incident-timeline: rejestr incydentów z terminami NIS2 i RODO"></a>
 </p>
 
 ## Aplikacje
