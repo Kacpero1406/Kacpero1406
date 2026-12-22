@@ -1,6 +1,6 @@
 {
   "login": "Kacpero1406",
-  "name": "Kacper",
+  "name": "Kacper Kulon",
   "role": "Cyberbezpieczeństwo i GRC",
   "tagline": "Narzędzia bezpieczeństwa, aplikacje webowe i mobilne, gry",
   "tags": ["NIS2", "Analiza ryzyka", "Ochrona danych", "Sieci", "Python"],
@@ -9,5 +9,7 @@
     "Aplikacje": ["Node.js", "React", "React Native", "Flask", "Firebase"],
     "Dane i DevOps": ["MongoDB", "SQLite", "Docker", "GitHub Actions", "Azure"]
   },
-  "demo": ["delivery-routes", "nis2-gap-tracker", "incident-timeline", "encrypted-notes", "image-steganography", "subnet-calculator", "pathfinding-visualizer", "snake-game"]
+  "demo": ["delivery-routes", "nis2-gap-tracker", "incident-timeline", "encrypted-notes", "image-steganography", "subnet-calculator", "pathfinding-visualizer", "snake-game"],
+  "education": [["Cyberbezpieczeństwo", "studia magisterskie, w trakcie"], ["Nowoczesne narzędzia administracyjne", "studia podyplomowe, w trakcie"], ["Programowanie aplikacji w chmurze", "studia I stopnia, WSB Merito"]],
+  "certificates": [["SAP", "certyfikat"], ["Google", "umiejętności AI"]]
 }

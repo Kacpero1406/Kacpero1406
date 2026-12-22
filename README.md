@@ -1,8 +1,10 @@
-<img src="metrics/header.svg" width="100%" alt="Kacper. Cyberbezpieczeństwo i GRC.">
+<img src="metrics/header.svg" width="100%" alt="Kacper Kulon. Cyberbezpieczeństwo i GRC.">
 
-Cześć! Zajmuję się cyberbezpieczeństwem, a najbardziej interesuje mnie GRC: ryzyko, zgodność i NIS2. Buduję narzędzia, które rozwiązują konkretny problem.
+Cześć! Studiuję cyberbezpieczeństwo, a najbardziej interesuje mnie GRC: ryzyko, zgodność i NIS2. Buduję narzędzia, które rozwiązują konkretny problem.
 
 <img src="metrics/stats.svg" width="100%" alt="Statystyki: projekty, aplikacje online, języki">
+
+<img src="metrics/about.svg" width="100%" alt="Wykształcenie: cyberbezpieczeństwo, studia magisterskie w trakcie; nowoczesne narzędzia administracyjne, studia podyplomowe w trakcie; programowanie aplikacji w chmurze, studia I stopnia, WSB Merito. Certyfikaty: SAP; Google, umiejętności AI.">
 
 <img src="metrics/calendar.svg" width="100%" alt="Kalendarz aktywności z ostatniego roku">
 

@@ -160,6 +160,17 @@ def stats(tiles: list[tuple[object, str]]) -> str:
     return svg(840, 112, "; ".join(f"{label}: {value}" for value, label in tiles), *parts)
 
 
+def about(education: list[list[str]], certificates: list[list[str]]) -> str:
+    parts = [panel(0, 0, 413, 224), panel(427, 0, 413, 224), text(24, 38, "Wykształcenie", 20, TEXT, 600), text(451, 38, "Certyfikaty", 20, TEXT, 600)]
+    for x, rows in ((24, education), (451, certificates)):
+        for i, (title, detail) in enumerate(rows):
+            y = 74 + i * 50
+            parts.append(f'<rect x="{x}" y="{y - 14}" width="4" height="36" rx="2" fill="{LEVELS[4]}"/>')
+            parts += [text(x + 16, y, title, 15, TEXT, 600), text(x + 16, y + 20, detail, 13, MUTED)]
+    label = "; ".join(f"{title}, {detail}" for title, detail in [*education, *certificates])
+    return svg(840, 224, f"Wykształcenie i certyfikaty: {label}", *parts)
+
+
 def shade(color: str, factor: float) -> str:
     return "#" + "".join(f"{round(int(color[i : i + 2], 16) * factor):02x}" for i in (1, 3, 5))
 
@@ -272,6 +283,7 @@ def build(config: dict, user: dict) -> dict[str, str]:
             (len(languages), plural(len(languages), "język", "języki", "języków")),
             (user["createdAt"][:4], "na GitHubie od"),
         ]),
+        "about.svg": about(config["education"], config["certificates"]),
         "calendar.svg": calendar(weeks, raw["totalContributions"]),
         "technologies.svg": technologies(config["technologies"], shares),
     }
