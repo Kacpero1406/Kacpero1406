@@ -12,20 +12,25 @@ Cześć! Studiuję cyberbezpieczeństwo, a najbardziej interesuje mnie GRC: ryzy
 
 ## Wypróbuj w przeglądarce
 
-[Samoocena NIS2 i rejestr ryzyk](https://kacpero1406.github.io/nis2-gap-tracker/) · [Trasy kierowców i panel dyspozytora](https://kacpero1406.github.io/delivery-routes/)
+[Samoocena NIS2 i rejestr ryzyk](https://kacpero1406.github.io/nis2-gap-tracker/) · [Terminy zgłoszenia incydentu z NIS2 i RODO](https://kacpero1406.github.io/incident-timeline/) · [Trasy kierowców i panel dyspozytora](https://kacpero1406.github.io/delivery-routes/) · [Szyfrowane notatki](https://kacpero1406.github.io/encrypted-notes/) · [Zaszyfrowana wiadomość w obrazie](https://kacpero1406.github.io/image-steganography/) · [Kalkulator podsieci IPv4](https://kacpero1406.github.io/subnet-calculator/) · [Wizualizacja algorytmów szukania drogi](https://kacpero1406.github.io/pathfinding-visualizer/) · [Gra Snake](https://kacpero1406.github.io/snake-game/)
 
 ## GRC i zgodność
 
 <p>
 <a href="https://github.com/Kacpero1406/nis2-gap-tracker"><img src="metrics/projects/nis2-gap-tracker.svg" width="49%" alt="nis2-gap-tracker: samoocena NIS2 i rejestr ryzyk"></a>
+<a href="https://github.com/Kacpero1406/incident-timeline"><img src="metrics/projects/incident-timeline.svg" width="49%" alt="incident-timeline: terminy zgłoszenia incydentu z NIS2 i RODO"></a>
 </p>
 
 ## Cyberbezpieczeństwo
 
 <p>
 <a href="https://github.com/Kacpero1406/auth-log-analyzer"><img src="metrics/projects/auth-log-analyzer.svg" width="49%" alt="auth-log-analyzer: wykrywanie ataków na SSH"></a>
+<a href="https://github.com/Kacpero1406/phishing-url-checker"><img src="metrics/projects/phishing-url-checker.svg" width="49%" alt="phishing-url-checker: ocena podejrzanych linków"></a>
+<a href="https://github.com/Kacpero1406/http-headers-checker"><img src="metrics/projects/http-headers-checker.svg" width="49%" alt="http-headers-checker: nagłówki bezpieczeństwa stron"></a>
 <a href="https://github.com/Kacpero1406/password-auditor"><img src="metrics/projects/password-auditor.svg" width="49%" alt="password-auditor: siła hasła i wycieki"></a>
 <a href="https://github.com/Kacpero1406/file-integrity-monitor"><img src="metrics/projects/file-integrity-monitor.svg" width="49%" alt="file-integrity-monitor: wykrywanie zmian w plikach"></a>
+<a href="https://github.com/Kacpero1406/encrypted-notes"><img src="metrics/projects/encrypted-notes.svg" width="49%" alt="encrypted-notes: szyfrowane notatki"></a>
+<a href="https://github.com/Kacpero1406/image-steganography"><img src="metrics/projects/image-steganography.svg" width="49%" alt="image-steganography: zaszyfrowana wiadomość w obrazie"></a>
 <a href="https://github.com/Kacpero1406/python-bank-server"><img src="metrics/projects/python-bank-server.svg" width="49%" alt="python-bank-server: bank klient-serwer"></a>
 </p>
 
@@ -41,6 +46,8 @@ Cześć! Studiuję cyberbezpieczeństwo, a najbardziej interesuje mnie GRC: ryzy
 ## Sieci i algorytmy
 
 <p>
+<a href="https://github.com/Kacpero1406/subnet-calculator"><img src="metrics/projects/subnet-calculator.svg" width="49%" alt="subnet-calculator: kalkulator podsieci IPv4"></a>
+<a href="https://github.com/Kacpero1406/pathfinding-visualizer"><img src="metrics/projects/pathfinding-visualizer.svg" width="49%" alt="pathfinding-visualizer: wizualizacja algorytmów szukania drogi"></a>
 <a href="https://github.com/Kacpero1406/python-calculator"><img src="metrics/projects/python-calculator.svg" width="49%" alt="python-calculator: bezpieczny kalkulator"></a>
 <a href="https://github.com/Kacpero1406/spa-js-azure"><img src="metrics/projects/spa-js-azure.svg" width="49%" alt="spa-js-azure: strona SPA bez frameworka"></a>
 </p>
@@ -49,6 +56,7 @@ Cześć! Studiuję cyberbezpieczeństwo, a najbardziej interesuje mnie GRC: ryzy
 
 <p>
 <a href="https://github.com/Kacpero1406/in-this-civilization"><img src="metrics/projects/in-this-civilization.svg" width="49%" alt="in-this-civilization: architektura gry na Roblox, projekt zespołowy"></a>
+<a href="https://github.com/Kacpero1406/snake-game"><img src="metrics/projects/snake-game.svg" width="49%" alt="snake-game: gra Snake"></a>
 <a href="https://github.com/Kacpero1406/TicTacToe"><img src="metrics/projects/TicTacToe.svg" width="49%" alt="TicTacToe: kółko i krzyżyk z minimaxem"></a>
 </p>
 
