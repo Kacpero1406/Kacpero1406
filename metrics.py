@@ -231,7 +231,7 @@ def calendar(weeks: list[list[tuple[date, int]]], total: int) -> str:
 
 
 def technologies(groups: dict[str, list[str]], shares: list[tuple[str, str, float]]) -> str:
-    parts = [text(24, 38, "Technologie", 20, TEXT, 600), text(451, 38, "Języki w repozytoriach", 20, TEXT, 600)]
+    parts = [text(24, 38, "Technologie w projektach", 20, TEXT, 600), text(451, 38, "Języki w repozytoriach", 20, TEXT, 600)]
     y = 62.0
     for name, items in groups.items():
         parts.append(text(24, y + 10, name, 13, MUTED))
@@ -253,7 +253,7 @@ def technologies(groups: dict[str, list[str]], shares: list[tuple[str, str, floa
         row = start + i * 30 + 8
         percent = f"{share * 100:.1f}".replace(".", ",") + "%"
         parts += [f'<circle cx="652" cy="{row - 5}" r="6" fill="{color}"/>', text(667, row, name, 14), text(816, row, percent, 14, MUTED, 400, "end")]
-    return svg(840, height, "Technologie i udział języków: " + ", ".join(f"{n} {s:.0%}" for n, _, s in shares),
+    return svg(840, height, "Technologie w projektach i udział języków: " + ", ".join(f"{n} {s:.0%}" for n, _, s in shares),
         panel(0, 0, 413, height), panel(427, 0, 413, height), *parts)
 
 

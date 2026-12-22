@@ -1,6 +1,6 @@
 <img src="metrics/header.svg" width="100%" alt="Kacper Kulon. Cyberbezpieczeństwo i GRC.">
 
-Cześć! Studiuję cyberbezpieczeństwo, a najbardziej interesuje mnie GRC: ryzyko, zgodność i NIS2. Buduję narzędzia, które rozwiązują konkretny problem.
+Cześć! Studiuję cyberbezpieczeństwo, a najbardziej interesuje mnie GRC: ryzyko, zgodność i NIS2. Aplikacje i narzędzia tworzę z pomocą AI: planuję funkcje, sprawdzam działanie i poprawiam błędy. Znam podstawy Pythona i cały czas się uczę, a docelowo chcę zajmować się pentestingiem.
 
 <img src="metrics/stats.svg" width="100%" alt="Statystyki: projekty, aplikacje online, języki">
 
@@ -8,7 +8,7 @@ Cześć! Studiuję cyberbezpieczeństwo, a najbardziej interesuje mnie GRC: ryzy
 
 <img src="metrics/calendar.svg" width="100%" alt="Kalendarz aktywności z ostatniego roku">
 
-<img src="metrics/technologies.svg" width="100%" alt="Technologie i udział języków">
+<img src="metrics/technologies.svg" width="100%" alt="Technologie w projektach i udział języków">
 
 ## Wypróbuj w przeglądarce
 
