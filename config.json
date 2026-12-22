@@ -11,5 +11,5 @@
   },
   "demo": ["delivery-routes", "nis2-gap-tracker", "incident-timeline", "encrypted-notes", "image-steganography", "subnet-calculator", "pathfinding-visualizer", "snake-game"],
   "education": [["Cyberbezpieczeństwo", "studia magisterskie, w trakcie"], ["Nowoczesne narzędzia administracyjne", "studia podyplomowe, w trakcie"], ["Programowanie aplikacji w chmurze", "studia I stopnia, WSB Merito"]],
-  "certificates": [["SAP", "certyfikat"], ["Google", "umiejętności AI"]]
+  "certificates": [["SAP S/4HANA", "certyfikat"], ["Google AI", "certyfikat"]]
 }

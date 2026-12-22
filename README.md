@@ -4,7 +4,7 @@ Cześć! Studiuję cyberbezpieczeństwo, a najbardziej interesuje mnie GRC: ryzy
 
 <img src="metrics/stats.svg" width="100%" alt="Statystyki: projekty, aplikacje online, języki">
 
-<img src="metrics/about.svg" width="100%" alt="Wykształcenie: cyberbezpieczeństwo, studia magisterskie w trakcie; nowoczesne narzędzia administracyjne, studia podyplomowe w trakcie; programowanie aplikacji w chmurze, studia I stopnia, WSB Merito. Certyfikaty: SAP; Google, umiejętności AI.">
+<img src="metrics/about.svg" width="100%" alt="Wykształcenie: cyberbezpieczeństwo, studia magisterskie w trakcie; nowoczesne narzędzia administracyjne, studia podyplomowe w trakcie; programowanie aplikacji w chmurze, studia I stopnia, WSB Merito. Certyfikaty: SAP S/4HANA; Google AI.">
 
 <img src="metrics/calendar.svg" width="100%" alt="Kalendarz aktywności z ostatniego roku">
 
