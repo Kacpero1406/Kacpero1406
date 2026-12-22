@@ -1,6 +1,6 @@
 <img src="metrics/header.svg" width="100%" alt="Kacper Kulon. Cyberbezpieczeństwo i GRC.">
 
-Cześć! Studiuję cyberbezpieczeństwo, a najbardziej interesuje mnie GRC: ryzyko, zgodność i NIS2. Aplikacje i narzędzia tworzę z pomocą AI: planuję funkcje, sprawdzam działanie i poprawiam błędy. Znam podstawy Pythona i cały czas się uczę, a docelowo chcę zajmować się pentestingiem.
+Cześć! Studiuję cyberbezpieczeństwo, a najbardziej interesuje mnie GRC: ryzyko, zgodność i NIS2. Aplikacje i narzędzia tworzę z pomocą AI: planuję funkcje, sprawdzam działanie i poprawiam błędy. Znam podstawy Pythona i cały czas się uczę. Chcę rozwijać się w pentestingu oraz w tworzeniu gier, aplikacji i systemów dla firm.
 
 <img src="metrics/stats.svg" width="100%" alt="Statystyki: projekty, aplikacje online, języki">
 
