@@ -1,0 +1,13 @@
+{
+  "login": "Kacpero1406",
+  "name": "Kacper",
+  "role": "Cyberbezpieczeństwo i GRC",
+  "tagline": "Narzędzia bezpieczeństwa, aplikacje webowe i mobilne, gry",
+  "tags": ["NIS2", "Analiza ryzyka", "Ochrona danych", "Sieci", "Python"],
+  "technologies": {
+    "Języki": ["Python", "JavaScript", "TypeScript", "SQL", "Luau"],
+    "Aplikacje": ["Node.js", "React", "React Native", "Flask", "Firebase"],
+    "Dane i DevOps": ["MongoDB", "SQLite", "Docker", "GitHub Actions", "Azure"]
+  },
+  "demo": ["delivery-routes", "nis2-gap-tracker", "incident-timeline", "encrypted-notes", "image-steganography", "subnet-calculator", "pathfinding-visualizer", "snake-game"]
+}

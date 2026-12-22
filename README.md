@@ -1,42 +1,53 @@
-![Kacper. Cyberbezpieczeństwo i GRC.](img/banner.svg)
+<img src="metrics/header.svg" width="100%" alt="Kacper. Cyberbezpieczeństwo i GRC.">
 
-Cześć! Zajmuję się cyberbezpieczeństwem, a najbardziej interesuje mnie GRC: ryzyko, zgodność i NIS2. Buduję narzędzia, które rozwiązują konkretny problem, i sprawdzam je testami.
+Cześć! Zajmuję się cyberbezpieczeństwem, a najbardziej interesuje mnie GRC: ryzyko, zgodność i NIS2. Buduję narzędzia, które rozwiązują konkretny problem.
 
-## Wybrane projekty
+<img src="metrics/stats.svg" width="100%" alt="Statystyki: projekty, aplikacje online, języki">
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/Kacpero1406/nis2-gap-tracker"><img src="img/nis2.png" alt="Panel NIS2 Gap Tracker z poziomem wdrożenia i listą luk"></a>
-<h3><a href="https://github.com/Kacpero1406/nis2-gap-tracker">NIS2 Gap Tracker</a></h3>
-Samoocena organizacji względem art. 21 NIS2 i rejestr ryzyk. Dane nie opuszczają przeglądarki.
-<br><br><b>JavaScript</b> · <a href="https://kacpero1406.github.io/nis2-gap-tracker/">otwórz aplikację</a>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/Kacpero1406/auth-log-analyzer"><img src="img/ssh.png" alt="Raport z wykrytymi atakami na SSH"></a>
-<h3><a href="https://github.com/Kacpero1406/auth-log-analyzer">Auth Log Analyzer</a></h3>
-Wykrywa ataki brute force i możliwe przejęcia kont w logach SSH. Tworzy raport HTML.
-<br><br><b>Python</b>
-</td>
-</tr>
-</table>
+<img src="metrics/calendar.svg" width="100%" alt="Kalendarz aktywności z ostatniego roku">
 
-### Bezpieczeństwo
+<img src="metrics/technologies.svg" width="100%" alt="Technologie i udział języków">
 
-| Projekt | Co robi | Technologie |
-|---|---|---|
-| [password-auditor](https://github.com/Kacpero1406/password-auditor) | ocenia hasła i sprawdza wycieki bez wysyłania hasła | Python |
-| [file-integrity-monitor](https://github.com/Kacpero1406/file-integrity-monitor) | wykrywa zmiany w plikach, podpisuje wzorzec | Python, HMAC |
-| [python-bank-server](https://github.com/Kacpero1406/python-bank-server) | bank klient-serwer: sesje, blokada konta, transakcje | Python, TCP, SQLite |
-| [python-calculator](https://github.com/Kacpero1406/python-calculator) | kalkulator z silnikiem odpornym na wstrzyknięcie kodu | Python, tkinter |
+## Wypróbuj w przeglądarce
 
-### Aplikacje i gry
+[Samoocena NIS2 i rejestr ryzyk](https://kacpero1406.github.io/nis2-gap-tracker/) · [Trasy kierowców i panel dyspozytora](https://kacpero1406.github.io/delivery-routes/)
 
-| Projekt | Co robi | Technologie |
-|---|---|---|
-| [fitnes_blog](https://github.com/Kacpero1406/fitnes_blog) | blog, kalkulator kalorii, panel admina i trener AI | Node.js, MongoDB, Docker |
-| [ProjektIngredio](https://github.com/Kacpero1406/ProjektIngredio) | przepisy AI z zawartości lodówki (projekt zespołowy) | React, TypeScript, mikroserwisy |
-| [in-this-civilization](https://github.com/Kacpero1406/in-this-civilization) | architektura gry kooperacyjnej na Roblox (projekt zespołowy) | Luau |
-| [radio-app-aws](https://github.com/Kacpero1406/radio-app-aws) | odtwarzacz radia internetowego | React |
-| [TicTacToe](https://github.com/Kacpero1406/TicTacToe) | kółko i krzyżyk z przeciwnikiem minimax | Python, Flask, Azure |
-| [spa-js-azure](https://github.com/Kacpero1406/spa-js-azure) | strona SPA bez frameworka | JavaScript, Azure |
+## GRC i zgodność
+
+<p>
+<a href="https://github.com/Kacpero1406/nis2-gap-tracker"><img src="metrics/projects/nis2-gap-tracker.svg" width="49%" alt="nis2-gap-tracker: samoocena NIS2 i rejestr ryzyk"></a>
+</p>
+
+## Cyberbezpieczeństwo
+
+<p>
+<a href="https://github.com/Kacpero1406/auth-log-analyzer"><img src="metrics/projects/auth-log-analyzer.svg" width="49%" alt="auth-log-analyzer: wykrywanie ataków na SSH"></a>
+<a href="https://github.com/Kacpero1406/password-auditor"><img src="metrics/projects/password-auditor.svg" width="49%" alt="password-auditor: siła hasła i wycieki"></a>
+<a href="https://github.com/Kacpero1406/file-integrity-monitor"><img src="metrics/projects/file-integrity-monitor.svg" width="49%" alt="file-integrity-monitor: wykrywanie zmian w plikach"></a>
+<a href="https://github.com/Kacpero1406/python-bank-server"><img src="metrics/projects/python-bank-server.svg" width="49%" alt="python-bank-server: bank klient-serwer"></a>
+</p>
+
+## Aplikacje
+
+<p>
+<a href="https://github.com/Kacpero1406/delivery-routes"><img src="metrics/projects/delivery-routes.svg" width="49%" alt="delivery-routes: trasy kierowców i panel dyspozytora"></a>
+<a href="https://github.com/Kacpero1406/fitnes_blog"><img src="metrics/projects/fitnes_blog.svg" width="49%" alt="fitnes_blog: blog z kalkulatorem i trenerem AI"></a>
+<a href="https://github.com/Kacpero1406/ProjektIngredio"><img src="metrics/projects/ProjektIngredio.svg" width="49%" alt="ProjektIngredio: przepisy z zawartości lodówki, projekt zespołowy"></a>
+<a href="https://github.com/Kacpero1406/radio-app-aws"><img src="metrics/projects/radio-app-aws.svg" width="49%" alt="radio-app-aws: radio internetowe"></a>
+</p>
+
+## Sieci i algorytmy
+
+<p>
+<a href="https://github.com/Kacpero1406/python-calculator"><img src="metrics/projects/python-calculator.svg" width="49%" alt="python-calculator: bezpieczny kalkulator"></a>
+<a href="https://github.com/Kacpero1406/spa-js-azure"><img src="metrics/projects/spa-js-azure.svg" width="49%" alt="spa-js-azure: strona SPA bez frameworka"></a>
+</p>
+
+## Gry
+
+<p>
+<a href="https://github.com/Kacpero1406/in-this-civilization"><img src="metrics/projects/in-this-civilization.svg" width="49%" alt="in-this-civilization: architektura gry na Roblox, projekt zespołowy"></a>
+<a href="https://github.com/Kacpero1406/TicTacToe"><img src="metrics/projects/TicTacToe.svg" width="49%" alt="TicTacToe: kółko i krzyżyk z minimaxem"></a>
+</p>
+
+<sub>Statystyki i karty tworzy codziennie mój skrypt [metrics.py](metrics.py) na podstawie danych z GitHuba.</sub>
